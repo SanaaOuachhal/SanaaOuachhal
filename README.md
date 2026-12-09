@@ -38,11 +38,11 @@ I care about clean architecture, secure authentication and services you can actu
 ### Tech stack
 
 **Languages:** Java · Go · Python · TypeScript · Bash  
-**Backend:** Spring Boot · Spring Security · Spring Cloud · JPA/Hibernate · REST · Kafka · RabbitMQ  
+**Backend:** Spring Boot · Spring Security · Spring Cloud · JPA/Hibernate · REST · Kafka   
 **Frontend:** React · Angular · Next.js  
 **Security:** Keycloak · OAuth2 / OpenID Connect · JWT  
 **DevOps & Cloud:** Docker · Kubernetes · Helm · Terraform · Argo CD · Jenkins · GitHub Actions · Azure DevOps  
-**Observability & Quality:** Prometheus · Grafana · ELK · OpenTelemetry · SonarQube · Trivy  
+**Observability & Quality:** Prometheus · Grafana · ELK · SonarQube · Trivy  
 **Databases:** PostgreSQL · MySQL · Elasticsearch
 
 ---
