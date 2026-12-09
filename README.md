@@ -16,7 +16,7 @@
 I build backend systems in **Java and Spring Boot**, and I ship them with **Docker, Kubernetes and CI/CD**.
 I care about clean architecture, secure authentication and services you can actually observe in production.
 
-- 🎓 Computer Science Engineer (EMSI, 2025) · Oracle Certified Professional, Java SE 17
+- 🎓 Computer Science Engineer (EMSI, 2025) 
 - 💼 Interested in fintech, data and enterprise platforms
 - ✅ **Open to full-time Backend / DevOps roles** in Casablanca or remote
 
