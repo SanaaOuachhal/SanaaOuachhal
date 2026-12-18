@@ -1,0 +1,212 @@
+{
+  "username": "SanaaOuachhal",
+  "name": "Sanaa Ouachhal",
+  "displayName": "SANAA",
+  "role": "Software Engineer / Java backend, DevOps & data",
+  "location": "Casablanca, Morocco",
+  "terminalProfile": {
+    "focus": [
+      "Java Backend",
+      "DevOps"
+    ],
+    "domain": "Fintech & Data",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "Docker",
+      "Kubernetes"
+    ],
+    "building": "Reliable cloud-native systems",
+    "mindset": "Learn. Build. Improve.",
+    "echo": "Building reliable backend and cloud-native systems.",
+    "comment": "From code to production."
+  },
+  "about": [
+    {
+      "date": "now",
+      "message": "Software Engineer: Java backend, DevOps and data"
+    },
+    {
+      "date": "2025",
+      "message": "Computer Science Engineer (Ingénieure d'État), EMSI"
+    },
+    {
+      "date": "2025",
+      "message": "Oracle Certified Professional, Java SE 17"
+    },
+    {
+      "date": "2025",
+      "message": "Google certificate: Spring Boot & Spring Cloud microservices"
+    },
+    {
+      "date": "2023",
+      "message": "IBM Agile & Scrum"
+    },
+    {
+      "date": "ongoing",
+      "message": "Data engineering bootcamp"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Java",
+      "icon": "siOpenjdk"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "siSpringboot"
+    },
+    {
+      "name": "Apache Kafka",
+      "icon": "siApachekafka"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "siRabbitmq"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Elasticsearch",
+      "icon": "siElasticsearch"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "siKubernetes"
+    },
+    {
+      "name": "Helm",
+      "icon": "siHelm"
+    },
+    {
+      "name": "Terraform",
+      "icon": "siTerraform"
+    },
+    {
+      "name": "Argo CD",
+      "icon": "siArgo"
+    },
+    {
+      "name": "Jenkins",
+      "icon": "siJenkins"
+    },
+    {
+      "name": "GitHub Actions",
+      "icon": "siGithubactions"
+    },
+    {
+      "name": "Prometheus",
+      "icon": "siPrometheus"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ShopFlow",
+      "url": "https://github.com/SanaaOuachhal/shopflow",
+      "description": "Event-driven microservices: an order saga choreographed over Kafka.",
+      "language": "Java 21",
+      "tags": [
+        "Spring Cloud",
+        "Kafka",
+        "React"
+      ]
+    },
+    {
+      "name": "PulseOps",
+      "url": "https://github.com/SanaaOuachhal/pulseops",
+      "description": "Payments platform with full observability, SLOs and a chaos panel.",
+      "language": "Java",
+      "tags": [
+        "OpenTelemetry",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    {
+      "name": "LaunchPad",
+      "url": "https://github.com/SanaaOuachhal/launchpad",
+      "description": "GitOps delivery with infrastructure as code, policies and image scanning.",
+      "language": "Terraform",
+      "tags": [
+        "Kubernetes",
+        "Argo CD",
+        "Trivy"
+      ]
+    },
+    {
+      "name": "DocMind",
+      "url": "https://github.com/SanaaOuachhal/docmind",
+      "description": "RAG document assistant that answers questions with cited sources.",
+      "language": "Java",
+      "tags": [
+        "Spring AI",
+        "pgvector",
+        "React"
+      ]
+    }
+  ],
+  "moreProjects": [
+    {
+      "name": "FlowBridge",
+      "url": "https://github.com/SanaaOuachhal/flowbridge",
+      "description": "integration hub routing orders from 3 channels to ERP and CRM (Spring Boot, Apache Camel, RabbitMQ, React)"
+    },
+    {
+      "name": "LogSense AI",
+      "url": "https://github.com/SanaaOuachhal/logsense-ai-analyzer",
+      "description": "log analyzer that reports severity, root cause and fixes (Spring Boot, Spring AI, React, TypeScript)"
+    }
+  ],
+  "openTo": [
+    "Backend, DevOps and Data Engineering roles in Casablanca or remote.",
+    "Especially interested in fintech, data and enterprise platforms."
+  ],
+  "signOff": "Casablanca, Morocco.",
+  "links": [
+    {
+      "name": "Portfolio",
+      "icon": "siVercel",
+      "url": "https://sanaaouachhal.vercel.app/"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "siLinkedin",
+      "url": "https://www.linkedin.com/in/sanaa-ouachhal-733053247/"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub",
+      "url": "https://github.com/SanaaOuachhal"
+    },
+    {
+      "name": "Email",
+      "icon": "siGmail",
+      "url": "mailto:ouachhal.sanaa@gmail.com"
+    },
+    {
+      "name": "Medium",
+      "icon": "siMedium",
+      "url": "https://medium.com/@sanaa.ouachhal.02"
+    },
+    {
+      "name": "X",
+      "icon": "siX",
+      "url": "https://x.com/SOuachhal"
+    }
+  ]
+}
