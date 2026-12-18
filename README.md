@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public activity. Commits: 9, PRs: 1, Issues: 1, Stars: 0, Repos: 25."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public activity. Commits: 9, PRs: 1, Issues: 1, Stars: 0, Repos: 24."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Java 36%, HTML 29%, TypeScript 27%, JavaScript 4%, HCL 1%, Other 3%."></picture>
 </p>
 
