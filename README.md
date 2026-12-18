@@ -17,16 +17,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Updated automatically by the Profile cards workflow."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Updated automatically by the Profile cards workflow."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Public activity. Commits: 9, PRs: 1, Issues: 1, Stars: 0, Repos: 25."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository languages. Java 36%, HTML 29%, TypeScript 27%, JavaScript 4%, HCL 1%, Other 3%."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. Updated automatically by the Profile cards workflow."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-summary-dark.svg"><img src="./profile/cards/streak-summary-light.svg" width="100%" alt="GitHub streak summary. 72 total contributions (Dec 18, 2022 - Present). Current streak: 1 days. Longest streak: 3 days."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Updated automatically by the Profile cards workflow."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Includes private activity. 31 contributions in the past year. Current streak: 1 days. Longest streak: 3 days."></picture>
 </p>
 
 <p align="center">
